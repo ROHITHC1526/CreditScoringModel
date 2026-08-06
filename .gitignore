@@ -1,0 +1,50 @@
+# Ignore all node_modules folders
+**/node_modules/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+npm-debug.log*
+
+# React
+build/
+dist/
+
+# Environment
+.env
+*.local
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (optional)
+*.h5
+*.keras
+*.pth
+
+# Python virtual environments
+venv/
+backend/venv/
+
+# Datasets
+dataset/
+
+# ML models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.npy
+*.pth
